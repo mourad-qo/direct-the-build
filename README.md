@@ -16,7 +16,7 @@
 [[الترخيص: MIT](https://img.shields.io/badge/License-MIT-lightgrey)](#الترخيص--license)
 
 ---
-![Arabic](screenshots/screenshot-arabic.png#gh-dark-mode-only)
+![Arabic](screenshots/screenshot-arabic.png)
 
 
 ## 🎯 لمن هذه الدورة؟ | Who is this course for?
@@ -101,7 +101,7 @@
 - **المشروع الختامي (Capstone):** مساحة بناء من 7 خطوات — من حزمة المعمارية إلى قرار قبول / رفض، مع قالب موجز جاهز للنسخ إلى وكيلك.
 
 ---
-![Arabic Light](screenshots/screenshot-arabic-light.png#gh-light-mode-only)
+![Arabic Light](screenshots/screenshot-arabic-light.png)
 ## 🚀 تشغيل الدورة | How to run
 
 لا يوجد تثبيت. لا يوجد خادم. لا توجد تبعيات.
